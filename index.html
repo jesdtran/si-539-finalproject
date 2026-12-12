@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tea Cabinet | Jessica Tran</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+<header>
+  <a href = "#main" class="skip-link">Skip to Main Content</a>
+        <nav>
+            <a href = "index.html">
+                <img src="images/Hand-drawn_tea_bag_with_curved_string.webp"
+                alt="Hand-drawn tea bad with curved string">
+            </a>
+            <ul>
+                <li><a href = "index.html">Cabinet</a></li>
+                <li><a href = "recipes.html">Recipes</a></li>
+                <li><a href = "about.html">About</a></li>
+            </ul>
+        </nav>
+  </header>
+
+<h1 class = "page-name">My Tea Cabinet</h1>
+
+
+<main id="main">
+    <div class ="tea-intro">
+        <h2>Click on any tea tin to learn more about it!</h2>
+        <p>Tea is one of my favorite beverages, and I love having a collection to choose from. Some mornings call for a strong cup of hojicha tea, while slow afternoons feel just right for refreshing and sweet. In the evening, I reach for a soothing herbal blend and let it steep while I wind down. Choosing what to brew is a small pleasure I look forward to every day. </p>
+    </div>
+    <div class="tea-cabinet">
+        <section class="tea-grid" aria-label="Tea cabinet">
+            <div id="red-tea-tin">
+                <button type="button" class="tea-button"
+                data-tea-dialog="red-tin-card"
+                aria-label="Red tea tin" aria-haspopup="dialog">
+                    <img src="images/red tea tin.png" alt="">
+                </button>
+            </div>
+            <div id="crane-matcha-tin">
+                <button type="button" class="tea-button"
+                data-tea-dialog="crane-matcha-card"
+                aria-label="Crane matcha tin" aria-haspopup="dialog">
+                    <img src="images/crane matcha tin.png" alt="">
+                </button>
+            </div>
+            <div id="matcha-fancy">
+                <button type="button" class="tea-button"
+                data-tea-dialog="matcha-fancy-card"
+                aria-label="Matcha green fancy" aria-haspopup="dialog">
+                    <img src="images/matcha green fancy.png" alt="">
+                </button>
+            </div>
+            <div id="hojicha">
+                <button type="button" class="tea-button"
+                data-tea-dialog="hojicha-card"
+                aria-label="Hojicha" aria-haspopup="dialog">
+                    <img src="images/hojicha.png" alt="">
+                </button>
+            </div>
+            <div id="honey-amber-oolong">
+                <button type="button" class="tea-button"
+                data-tea-dialog="honey-amber-oolong-card"
+                aria-label="Honey Amber Oolong" aria-haspopup="dialog">
+                    <img src="images/Honey Amber Oolong.png" alt="">
+                </button>
+            </div>
+            <div id="matcha-maeda-en">
+                <button type="button" class="tea-button"
+                data-tea-dialog="matcha-maeda-en-card"
+                aria-label="Matcha Maeda-en" aria-haspopup="dialog">
+                    <img src="images/matcha maeda-en.png" alt="">
+                </button>
+            </div>
+            <div id="sweetend-matcha">
+                <button type="button" class="tea-button"
+                data-tea-dialog="sweetened-matcha-card"
+                aria-label="Sweetened Matcha" aria-haspopup="dialog">
+                    <img src="images/sweetened matcha.png" alt="">
+                </button>
+            </div>
+            <div id="yama-matcha">
+                <button type="button" class="tea-button"
+                data-tea-dialog="yama-matcha-card"
+                aria-label="Yama Matcha" aria-haspopup="dialog">
+                    <img src="images/yama matcha.png" alt="">
+                </button>
+            </div>
+            <div id="green-tea-jar">
+                <button type="button" class="tea-button"
+                data-tea-dialog="green-tea-jar-card"
+                aria-label="Green Tea Jar" aria-haspopup="dialog">
+                    <img src="images/green tea jar.png" alt="">
+                </button>
+            </div>
+            <div id="pink-matcha-bowl">
+                <button type="button" class="tea-button"
+                data-tea-dialog="pink-matcha-bowl-card"
+                aria-label="Pink Matcha Bowl" aria-haspopup="dialog">
+                    <img src="images/pink matcha bowl.png" alt="Pink matcha bowl">
+                </button>
+            </div>
+            <div id="purple-matcha-bowl">
+                <button type="button" class="tea-button"
+                data-tea-dialog="purple-matcha-bowl-card"
+                aria-label="Purple Matcha Bowl" aria-haspopup="dialog">
+                    <img src="images/purple matcha bowl.png" alt="Purple matcha bowl">
+                </button>
+            </div>
+            <div id="kettle">
+                <button type="button" class="tea-button"
+                data-tea-dialog="kettle-card"
+                aria-label="White Kettle" aria-haspopup="dialog">
+                    <img src="images/kettle.png" alt="White kettle">
+                </button>
+            </div>
+        </section>
+    </div>
+
+
+    <dialog id="red-tin-card" class="tea-card" aria-labelledby="red-tin-title">
+    <h2 id="red-tin-title">Red Tea Tin with Hojicha</h2>
+    <img src="images/red tea tin.png" alt="Tall cylindrical red tea tin with matte, paper-like finish">
+    <p>This tea tin contains my favorite hojicha tea from the brand Marukuyu Koyamaen. I've used this hojicha for both hojicha lattes and making hijicha tiramisu.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="crane-matcha-card" class="tea-card" aria-labelledby="crane-matcha-title">
+    <h2 id="crane-matcha-title">Crane Matcha Tin</h2>
+    <img src="images/crane matcha tin.png" alt="Tall cylindrical black tea cannister with gold decorative design and a crane in the middle">
+    <p>This tea cannister is empty, but it has a beautiful design. I plan to fill it with my next matcha or hojicha purchase.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="matcha-fancy-card" class="tea-card" aria-labelledby="matcha-fancy-title">
+    <h2 id="matcha-fancy-title">Fancy Matcha</h2>
+    <img src="images/matcha green fancy.png" alt="Short green cylindrical tea cannister with gold floral decorative design and matcha inside">
+    <p>This tea cannister has the highest quality matcha that I own; I bought it at the Tsukiji Fish Market in Tokyo, Japan. This tea is incredibly smooth, and I prefer using it to make my iced matcha lattes.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="hojicha-card" class="tea-card" aria-labelledby="hojicha-title">
+    <h2 id="hojicha-title">Hojicha Loose Leaf Tea</h2>
+    <img src="images/hojicha.png" alt="Hexagonal glass jar of Hojicha loose leaf tea with a gold lid">
+    <p>I bought this hojicha from a local tea shop in Uji, Japan. It has a unique, roasted flavor that I really enjoy. I enjoy this tea both hot and cold.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="honey-amber-oolong-card" class="tea-card" aria-labelledby="honey-amber-oolong-title">
+    <h2 id="honey-amber-oolong-title">Honey Amber Oolong</h2>
+    <img src="images/Honey Amber Oolong.png" alt="Cardboard paper tea bag with a honey amber oolong label">
+    <p>This is a delicious oolong tea with a honey-like sweetness and amber color. It's also my only tea from Vietnam.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="matcha-maeda-en-card" class="tea-card" aria-labelledby="matcha-maeda-en-title">
+    <h2 id="matcha-maeda-en-title">Matcha Maeda-en</h2>
+    <img src="images/matcha maeda-en.png" alt="cylindrical short green tea cannister with matcha inside">
+    <p>I bought this matcha from a local Japanese grocery store in Austin, TX. This is an affordable option that still delivers a great taste.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="sweetened-matcha-card" class="tea-card" aria-labelledby="sweetened-matcha-title">
+    <h2 id="sweetened-matcha-title">Sweetened Matcha</h2>
+    <img src="images/sweetened matcha.png" alt="cylindrical white and green tea cannister with sweetened matcha">
+    <p>I got this sweetened matcha from Uji, Japan at a famous tea shop called Nakamura Tokichi. I love this tea for hot days when I my matcha a little sweeter than usual.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="yama-matcha-card" class="tea-card" aria-labelledby="yama-matcha-title">
+    <h2 id="yama-matcha-title">Yama Matcha</h2>
+    <img src="images/yama matcha.png" alt="Black cylindrical tea cannister with Yama Matcha written in white on a silver label">
+    <p>I got this matcha from one of my favorite online stores, The Steeping Room, during the great matcha shortage. It's a higher quality matcha than what I usually buy.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="green-tea-jar-card" class="tea-card" aria-labelledby="green-tea-jar-title">
+    <h2 id="green-tea-jar-title">Sencha Tea Jar</h2>
+    <img src="images/green tea jar.png" alt="Square glass jar of Sencha loose leaf tea with a silver lid">
+    <p>Sencha is a type of green tea that is known for its fresh and grassy flavor. I mostly drink this tea hot with a little bit of sugar, but it can also be enjoyed cold as an iced tea.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="pink-matcha-bowl-card" class="tea-card" aria-labelledby="pink-matcha-bowl-title">
+    <h2 id="pink-matcha-bowl-title">Pink Matcha Bowl</h2>
+    <img src="images/pink matcha bowl.png" alt="Pink Matcha Bowl">
+    <p>I got this bowl since it was part of a set on Amazon. There was a time when I was making matcha every day, but I didn't want to wash the dishes every day.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="purple-matcha-bowl-card" class="tea-card" aria-labelledby="purple-matcha-bowl-title">
+    <h2 id="purple-matcha-bowl-title">Purple Matcha Bowl</h2>
+    <img src="images/purple matcha bowl.png" alt="Purple Matcha Bowl">
+    <p>I picked up this ceramic bowl in Uji, Japan, the matcha capital. It was the first tool that I bought myself to kickstart my matcha journey.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+<dialog id="kettle-card" class="tea-card" aria-labelledby="kettle-title">
+    <h2 id="kettle-title">White Kettle</h2>
+    <img src="images/kettle.png" alt="White Kettle">
+    <p>I got this kettle as a gift from my mom after I told her I needed to spruce up my tea setup. It just felt wrong to microwave the water for my tea.</p>
+    <form method="dialog" class="tea-close">
+        <button type="submit" aria-label="Close">&times;</button>
+    </form>
+</dialog>
+
+
+
+</main>
+
+<footer>
+      <p>&copy; <span id = "year">2026</span> Jessica Tran</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
