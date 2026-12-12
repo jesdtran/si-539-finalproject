@@ -16,7 +16,7 @@ nav {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 16px;
     margin: 0;
     background-color: #eee4da;
     padding: 0px 120px;
@@ -55,7 +55,7 @@ nav a:focus{
 nav ul {
     display: flex;
     flex-direction: row;
-    gap: 1rem;
+    gap: 16px;
     list-style: none;
 
 }
@@ -141,7 +141,7 @@ body {
 
 .tea-card img {
     display: block;
-    max-width: 100%;
+    max-width: 380px;
     max-height: 300px;
     margin-inline: auto;
 }
@@ -152,7 +152,7 @@ body {
     right: 10px;
     background: transparent;
     border: none;
-    font-size: 1.5rem;
+    font-size: 24px;
     cursor: pointer;
 }
 
@@ -163,7 +163,7 @@ body {
     height: 30px;
     padding: 0;
     border: none;
-    border-radius: 50%;
+    border-radius: 15px;
     background: transparent;
     color: #3b2418;
     font-size: 28px;
@@ -223,11 +223,11 @@ body {
     align-items: center;
     justify-content: center;
     width: 400px;
-    height: 100%;
+    height: auto;
     padding: 12px 20px;
     border: 1px solid #ccc;
     border-radius: 15px;
-    background-color: #f3e8d8;
+    background-color: #ffffff;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     gap: 50px;
     text-align: center;
@@ -235,7 +235,7 @@ body {
 
 .recipe-card img {
     display: block;
-    max-width: 100%;
+    max-width: 400px;
     max-height: 350px;
     margin-inline: auto;
     border-radius: 15px;
@@ -255,7 +255,7 @@ body {
 
 .selfie img{
     display: block;
-    max-width: 100%;
+    max-width: 233px;
     max-height: 350px;
     margin-inline: auto;
     border-radius: 15px;
@@ -349,6 +349,178 @@ body {
     text-align: center;
 }
 
+@media (max-width: 770px){
+    nav {
+        padding: 0 32px;
+    }
+
+    .tea-intro {
+        width: auto;
+        height: auto;
+        margin: 60px 16px 0;
+        padding: 8px 24px;
+    }
+
+    .tea-cabinet {
+        background-image: url('../images/tea cabinet mobile.webp');
+        width: 468px;
+        height: 1268px;
+        padding-top: 101px;
+        margin: 60px auto;
+    }
+
+    .tea-grid {
+        width: 407px;
+        height: 1107px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+        justify-content: stretch;
+    }
+
+    .tea-grid img {
+        display: block;
+        max-width: 168px;
+        max-height: 166px;
+    }
+
+    .recipe-grid {
+        padding: 20px 16px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin: 60px 16px;
+    }
+
+    .about-intro {
+        width: auto;
+        height: auto;
+    }
+
+    .grid-sub {
+        width: auto;
+        margin: 0 16px;
+    }
+
+    .external-teas-all {
+        justify-content: center;
+        gap: 24px;
+        margin: 60px 16px;
+    }
+}
+
 @media (max-width: 500px){
-    
+    .tea-cabinet {
+        background-image: url('../images/tea cabinet mobile.webp');
+        width: 328px;
+        height: 889px;
+        padding-top: 71px;
+        margin: 40px auto;
+    }
+
+    .tea-grid {
+        width: 285px;
+        height: 776px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+        justify-content: stretch;
+    }
+
+    .tea-grid img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 112px;
+        max-height: 108px;
+    }
+
+    nav {
+        padding: 0 16px;
+    }
+
+    nav img {
+        width: 56px;
+    }
+
+    nav ul {
+        gap: 12px;
+        padding: 0;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    /* Cabinet page */
+    .tea-intro {
+        width: auto;
+        height: auto;
+        margin: 40px 16px 0;
+        padding: 8px 16px;
+    }
+
+    .tea-card[open] {
+        box-sizing: border-box;
+        width: 328px;
+        height: fit-content;
+        max-height: 600px;
+        overflow-y: auto;
+    }
+
+    .recipe-grid {
+        padding: 20px 16px;
+    }
+
+    .recipe-card {
+        box-sizing: border-box;
+        width: 328px;
+        gap: 20px;
+    }
+
+    .tea-card img,
+    .recipe-card img {
+        max-width: 286px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin: 40px 16px;
+    }
+
+    .about-intro {
+        width: auto;
+        height: auto;
+    }
+
+    .about-intro p {
+        padding: 0 0 16px;
+    }
+
+    .selfie img {
+        box-sizing: border-box;
+    }
+
+    .grid-sub {
+        margin: 0 16px;
+        width: auto;
+    }
+
+    .external-teas-all {
+        justify-content: center;
+        gap: 24px;
+        margin: 40px 16px;
+    }
+
+    .external-teas {
+        box-sizing: border-box;
+        width: 300px;
+        max-height: none;
+    }
+
+    .external-teas img {
+        width: 257px;
+        height: auto;
+    }
 }
