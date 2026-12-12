@@ -112,9 +112,8 @@ body {
 
 .tea-button:focus {
     outline: 3px solid yellow;
-    outline-offset: -1px;
+    outline-offset: 1px;
 }
-
 
 .tea-card[open] {
     display: flex;
